@@ -30,9 +30,10 @@ You can flash the pre-compiled firmware directly to your ESP32/nRF52 board using
 |             | Info:                           | List of supported boards:                | Work with:              |
 |-------------|---------------------------------|------------------------------------------|-------------------------|
 | V2.1        | Vest emulation                  | ESP32 Classic <br> ESP32 C3 <br> ESP32 S3 <br> nRF52840 | android <br> quest/pico <br> PCVR |
-| V3          | Vest emulation <br> EMS arm bands emulation  | nRF52840                                 | PCVR                    |
+| V3          | Vest emulation <br> EMS arm bands emulation  | nRF52840                                 | android <br> quest/pico* <br> PCVR                   |
 | unsupported |                                 | ESP8266 <br> ESP32 S2                         |                         |
 
+*There might be some problems when pairing tactos. if one of the tactos fails to pair, disconnect and reconnect the board, then try again.
 ## Acknowledgments
 
 This project relies heavily on the incredible reverse-engineering work done by the **[SenseShift](https://github.com/senseshift/)** project.
